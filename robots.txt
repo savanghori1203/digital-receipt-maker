@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://digital-receipt-maker.netlify.app/sitemap.xml

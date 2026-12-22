@@ -1,0 +1,494 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Free Invoice & Receipt Generator - No Sign Up Required</title>
+<meta name="description" content="Create a professional invoice or receipt in seconds — 100% free, no sign up, no data stored. Fill the form, preview live, then print or save as PDF.">
+<meta name="keywords" content="free invoice generator, free receipt generator, invoice maker online, print receipt, save invoice as pdf, no login invoice, freelancer invoice tool, small business receipt maker, uber driver receipt, delivery receipt generator">
+<meta name="author" content="Digital Receipt">
+<link rel="canonical" href="https://digital-receipt-maker.netlify.app/">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<!-- Google Search Console ownership verification — get this tag from
+     search.google.com/search-console after adding your live domain,
+     then paste the content value here. -->
+<meta name="google-site-verification" content="hrGySvrnHxD6iwn5lZmqIMzoenk7kkHu_vrm51GTAQs">
+
+<!-- Open Graph -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="Free Invoice & Receipt Generator - No Sign Up Required">
+<meta property="og:description" content="Create, preview and print a professional invoice or receipt in under 2 minutes. 100% free, no login, no data stored on any server.">
+<meta property="og:url" content="https://digital-receipt-maker.netlify.app/">
+<meta property="og:site_name" content="Digital Receipt">
+<meta property="og:image" content="https://digital-receipt-maker.netlify.app/og-image.png">
+<meta property="og:locale" content="en_US">
+
+<!-- Twitter -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Free Invoice & Receipt Generator - No Sign Up Required">
+<meta name="twitter:description" content="Create, preview and print a professional invoice or receipt in under 2 minutes. 100% free, no login required.">
+<meta name="twitter:image" content="https://digital-receipt-maker.netlify.app/og-image.png">
+
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 34 34'%3E%3Crect width='34' height='34' rx='9' fill='%232f5dff'/%3E%3Cpath d='M10 7h14v18.6l-2.2-1.45-2.2 1.45-2.2-1.45-2.2 1.45-2.2-1.45-2.2 1.45V7z' fill='%23fff'/%3E%3Crect x='13' y='12.5' width='8' height='1.6' rx='0.8' fill='%23a9b8ef'/%3E%3Crect x='13' y='16.3' width='8' height='1.6' rx='0.8' fill='%23a9b8ef'/%3E%3Crect x='13' y='20.1' width='5' height='1.6' rx='0.8' fill='%23a9b8ef'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="css/style.css">
+
+<!-- Structured Data: WebApplication -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "Digital Receipt - Free Invoice & Receipt Generator",
+  "url": "https://digital-receipt-maker.netlify.app/",
+  "applicationCategory": "BusinessApplication",
+  "operatingSystem": "Any (Web Browser)",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "description": "A free, no-signup online tool to generate professional invoices and receipts instantly. Fill a form, preview live, and print or save as PDF. No data is stored on any server."
+}
+</script>
+
+<!-- Structured Data: FAQ -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Is this invoice and receipt generator really free?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Yes. It is 100% free with no hidden fees, no subscription, and no credit card required. There is no limit on how many invoices or receipts you can create." }
+    },
+    {
+      "@type": "Question",
+      "name": "Do I need to create an account or log in?",
+      "acceptedAnswer": { "@type": "Answer", "text": "No. There is no sign up, login, or account creation. Open the page and start creating your invoice or receipt immediately." }
+    },
+    {
+      "@type": "Question",
+      "name": "Is my business or client data stored anywhere?",
+      "acceptedAnswer": { "@type": "Answer", "text": "No data is sent to or stored on any server. Everything runs directly in your browser using JavaScript, and your draft is only kept locally on your own device so you don't lose your progress." }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I save my invoice as a PDF?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Click the Print / Save as PDF button, then choose 'Save as PDF' as the destination printer in your browser's print dialog. If you see a date, title, or web address printed on the page, open 'More settings' in that dialog and turn off 'Headers and footers' (or set Margins to 'None') for a completely clean PDF. This works on Chrome, Edge, Firefox, and Safari on desktop and mobile." }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I use this for Uber, DoorDash, or delivery driver receipts?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Yes. Gig workers commonly use this tool to quickly generate expense receipts, mileage receipts, and client invoices for tax and reimbursement purposes." }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I add my own business logo?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Yes. Use the logo upload field to add your business logo. It appears instantly in the live preview and stays entirely in your browser." }
+    }
+  ]
+}
+</script>
+
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XDEBW1H1N6"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-XDEBW1H1N6');
+</script>
+
+<!--
+  GOOGLE ADSENSE LOADER — uncomment once your site is approved, and replace
+  ca-pub-XXXXXXXXXXXXXXXX with the Publisher ID from your AdSense account.
+  This must load on a live, deployed domain — it will not work from a local
+  file or localhost.
+
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-XXXXXXXXXXXXXXXX" crossorigin="anonymous"></script>
+-->
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a href="/" class="logo" aria-label="Digital Receipt home">
+      <svg class="logo-mark" width="34" height="34" viewBox="0 0 34 34" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+        <rect width="34" height="34" rx="9" fill="url(#logoGradient)"/>
+        <path d="M10 7h14v18.6l-2.2-1.45-2.2 1.45-2.2-1.45-2.2 1.45-2.2-1.45-2.2 1.45V7z" fill="#fff"/>
+        <rect x="13" y="12.5" width="8" height="1.6" rx="0.8" fill="#a9b8ef"/>
+        <rect x="13" y="16.3" width="8" height="1.6" rx="0.8" fill="#a9b8ef"/>
+        <rect x="13" y="20.1" width="5" height="1.6" rx="0.8" fill="#a9b8ef"/>
+        <defs>
+          <linearGradient id="logoGradient" x1="0" y1="0" x2="34" y2="34" gradientUnits="userSpaceOnUse">
+            <stop stop-color="#2f5dff"/>
+            <stop offset="1" stop-color="#12b886"/>
+          </linearGradient>
+        </defs>
+      </svg>
+      <span class="logo-text">Digital <span class="logo-accent">Receipt</span></span>
+    </a>
+    <button type="button" class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="primaryNav">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><path d="M4 6h16M4 12h16M4 18h16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+    <nav class="site-nav" id="primaryNav" aria-label="Primary">
+      <a href="#app">Create Invoice</a>
+      <a href="#how-it-works">How It Works</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+  </div>
+</header>
+
+<!--
+  Ad Slot: Top Leaderboard. When your ad unit is ready, delete the
+  <span class="ad-label"> line below and paste your snippet in its place:
+
+  <ins class="adsbygoogle"
+       style="display:block"
+       data-ad-client="ca-pub-XXXXXXXXXXXXXXXX"
+       data-ad-slot="XXXXXXXXXX"
+       data-ad-format="auto"
+       data-full-width-responsive="true"></ins>
+  <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+-->
+<div class="ad-slot ad-leaderboard" aria-hidden="true">
+  <span class="ad-label">Advertisement</span>
+</div>
+
+<main>
+  <section class="hero wrap">
+    <h1>Make a Free Invoice or Receipt in Minutes — No Sign Up Needed</h1>
+    <p class="hero-sub">Whether you're a freelancer, run a small shop, or drive for a delivery app, you can put together a receipt or invoice right here. Just type in a few details on the left and watch it come together on the right. When it looks good, print it or save it as a PDF. Nothing you enter is ever sent anywhere — it stays on your own computer or phone.</p>
+    <div class="trust-row">
+      <span><span class="icon-badge"><svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><path d="M12 3v3M12 18v3M4.2 4.2l2.1 2.1M17.7 17.7l2.1 2.1M3 12h3M18 12h3M4.2 19.8l2.1-2.1M17.7 6.3l2.1-2.1" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></span>Free to use</span>
+      <span><span class="icon-badge"><svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><rect x="5" y="11" width="14" height="9" rx="2" stroke="currentColor" stroke-width="1.8"/><path d="M8 11V7a4 4 0 0 1 7.4-2.1" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><circle cx="12" cy="15.5" r="1.4" fill="currentColor"/></svg></span>No login required</span>
+      <span><span class="icon-badge"><svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><path d="M12 3l7 3v5.5c0 4.4-2.9 7.6-7 9.5-4.1-1.9-7-5.1-7-9.5V6l7-3z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M9 12.2l2 2 4-4.4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Nothing stored online</span>
+      <span><span class="icon-badge"><svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><path d="M7 8V4h10v4" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><rect x="4" y="8" width="16" height="8" rx="1.6" stroke="currentColor" stroke-width="1.8"/><path d="M7 15h10v5H7v-5z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg></span>Print or save as PDF instantly</span>
+    </div>
+  </section>
+
+  <section id="app" class="app-section wrap">
+    <form id="receiptForm" class="panel form-panel" autocomplete="off">
+      <h2 class="visually-hidden">Invoice / Receipt Details Form</h2>
+
+      <div class="field-group">
+        <div class="field-row">
+          <label>Document Type
+            <select id="docType">
+              <optgroup label="Invoices">
+                <option value="Invoice">Invoice</option>
+                <option value="Tax Invoice">Tax Invoice</option>
+                <option value="Proforma Invoice">Proforma Invoice</option>
+              </optgroup>
+              <optgroup label="Receipts">
+                <option value="Receipt" selected>Receipt</option>
+                <option value="Sales Receipt">Sales Receipt</option>
+                <option value="Cash Receipt">Cash Receipt</option>
+              </optgroup>
+              <optgroup label="Quotes">
+                <option value="Quote">Quote</option>
+                <option value="Estimate">Estimate</option>
+              </optgroup>
+              <optgroup label="Other">
+                <option value="Credit Note">Credit Note</option>
+                <option value="Purchase Order">Purchase Order</option>
+                <option value="Delivery Note">Delivery Note</option>
+              </optgroup>
+            </select>
+          </label>
+          <label>Currency
+            <select id="currency">
+              <option value="$">USD ($)</option>
+              <option value="₹">INR (₹)</option>
+              <option value="€">EUR (€)</option>
+              <option value="£">GBP (£)</option>
+              <option value="¥">JPY (¥)</option>
+              <option value="A$">AUD (A$)</option>
+              <option value="C$">CAD (C$)</option>
+            </select>
+          </label>
+        </div>
+      </div>
+
+      <fieldset class="field-group">
+        <legend>Template Style</legend>
+        <div class="template-picker" id="templatePicker" role="radiogroup" aria-label="Template style">
+          <button type="button" class="template-swatch swatch-classic active" data-template="classic" aria-pressed="true">
+            <span class="swatch-preview"></span>
+            <span class="swatch-name">Classic</span>
+          </button>
+          <button type="button" class="template-swatch swatch-modern" data-template="modern" aria-pressed="false">
+            <span class="swatch-preview"></span>
+            <span class="swatch-name">Modern</span>
+          </button>
+          <button type="button" class="template-swatch swatch-minimal" data-template="minimal" aria-pressed="false">
+            <span class="swatch-preview"></span>
+            <span class="swatch-name">Minimal</span>
+          </button>
+          <button type="button" class="template-swatch swatch-bold" data-template="bold" aria-pressed="false">
+            <span class="swatch-preview"></span>
+            <span class="swatch-name">Bold</span>
+          </button>
+        </div>
+      </fieldset>
+
+      <fieldset class="field-group">
+        <legend>Your Business</legend>
+        <label>Business / Your Name
+          <input type="text" id="businessName" placeholder="e.g. Ghori Freelance Services">
+        </label>
+        <div class="field-row">
+          <label>Email
+            <input type="email" id="businessEmail" placeholder="you@example.com">
+          </label>
+          <label>Phone
+            <input type="tel" id="businessPhone" placeholder="+1 555 000 0000">
+          </label>
+        </div>
+        <label>Address
+          <input type="text" id="businessAddress" placeholder="Street, City, Country">
+        </label>
+        <label id="taxIdField" class="field-hidden">Tax ID / GSTIN
+          <input type="text" id="businessTaxId" placeholder="e.g. 22AAAAA0000A1Z5">
+        </label>
+        <label>Logo (optional)
+          <input type="file" id="logoInput" accept="image/*">
+        </label>
+      </fieldset>
+
+      <fieldset class="field-group">
+        <legend id="clientSectionLabel">Bill To</legend>
+        <label id="clientNameLabel"><span class="label-text">Client Name</span>
+          <input type="text" id="clientName" placeholder="Client or customer name">
+        </label>
+        <label>Client Email / Phone
+          <input type="text" id="clientContact" placeholder="Optional">
+        </label>
+        <label id="referenceField" class="field-hidden">Original Invoice No.
+          <input type="text" id="referenceNumber" placeholder="e.g. INV-0004">
+        </label>
+      </fieldset>
+
+      <fieldset class="field-group">
+        <legend>Document Info</legend>
+        <div class="field-row">
+          <label>Number
+            <input type="text" id="docNumber" placeholder="INV-0001">
+          </label>
+          <label>Date
+            <input type="date" id="docDate">
+          </label>
+        </div>
+      </fieldset>
+
+      <fieldset class="field-group">
+        <legend>Items</legend>
+        <div id="itemsList" class="items-list"></div>
+        <button type="button" id="addItemBtn" class="btn-secondary">+ Add Item</button>
+      </fieldset>
+
+      <fieldset class="field-group">
+        <legend>Totals</legend>
+        <div class="field-row">
+          <label>Tax (%)
+            <input type="number" id="taxPercent" min="0" step="0.01" value="0">
+          </label>
+          <label>Discount (%)
+            <input type="number" id="discountPercent" min="0" step="0.01" value="0">
+          </label>
+        </div>
+      </fieldset>
+
+      <fieldset class="field-group">
+        <legend>Notes / Terms</legend>
+        <textarea id="notes" rows="3" placeholder="Thank you for your business!"></textarea>
+      </fieldset>
+
+      <div class="action-row">
+        <button type="button" id="printBtn" class="btn-primary">🖨️ Print / Save as PDF</button>
+        <button type="button" id="sampleBtn" class="btn-secondary">Fill Sample Data</button>
+        <button type="button" id="clearBtn" class="btn-ghost">Clear Form</button>
+      </div>
+      <p class="privacy-note">
+        <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><rect x="5" y="11" width="14" height="9" rx="2" stroke="currentColor" stroke-width="1.8"/><path d="M8 11V8a4 4 0 0 1 8 0v3" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><circle cx="12" cy="15.5" r="1.3" fill="currentColor"/></svg>
+        <span>Nothing you type here ever leaves your browser. There is no server, no database, and no tracking of your invoice data.</span>
+      </p>
+      <p class="print-tip">
+        <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><path d="M9 18h6M10 21h4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><path d="M12 3a6 6 0 0 0-3.5 10.9c.6.45 1 1.15 1 1.9V16h5v-.2c0-.75.4-1.45 1-1.9A6 6 0 0 0 12 3z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
+        <span>Getting a date, title, or web address printed at the top/bottom of your PDF? That's added by your browser, not by us. In the print window, open <strong>"More settings"</strong> and turn off <strong>"Headers and footers"</strong> (or set Margins to <strong>"None"</strong>) for a completely clean page. If you're using the <strong>Modern</strong> or <strong>Bold</strong> template and its colors look faded or missing, turn <strong>"Background graphics"</strong> ON in that same "More settings" panel. Your browser will remember these settings next time.</span>
+      </p>
+    </form>
+
+    <div class="preview-col">
+      <p class="sample-note" id="sampleNote">👀 <strong>Sample preview</strong> — start typing on the left to build your own invoice or receipt.</p>
+      <div class="panel preview-panel" id="printArea">
+        <div class="receipt" id="receiptPreview">
+          <!-- populated by js/app.js -->
+        </div>
+      </div>
+      <!--
+        Ad Slot: Sidebar (300x250 or responsive). Not on #printArea, so it
+        never shows up in a printed/PDF receipt. Replace the span below with:
+
+        <ins class="adsbygoogle"
+             style="display:block"
+             data-ad-client="ca-pub-XXXXXXXXXXXXXXXX"
+             data-ad-slot="XXXXXXXXXX"
+             data-ad-format="auto"
+             data-full-width-responsive="true"></ins>
+        <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+      -->
+      <div class="ad-slot ad-sidebar" aria-hidden="true">
+        <span class="ad-label">Advertisement</span>
+      </div>
+    </div>
+  </section>
+
+  <!--
+    Ad Slot: In-content (below the tool, above the article content). Replace
+    the span below with:
+
+    <ins class="adsbygoogle"
+         style="display:block"
+         data-ad-client="ca-pub-XXXXXXXXXXXXXXXX"
+         data-ad-slot="XXXXXXXXXX"
+         data-ad-format="auto"
+         data-full-width-responsive="true"></ins>
+    <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+  -->
+  <div class="ad-slot ad-incontent wrap" aria-hidden="true">
+    <span class="ad-label">Advertisement</span>
+  </div>
+
+  <section id="how-it-works" class="content-section wrap">
+    <h2>How the Free Invoice &amp; Receipt Generator Works</h2>
+    <ol class="steps">
+      <li><strong>Enter your details.</strong> Add your business name, client name, and line items with quantity and price.</li>
+      <li><strong>Watch the live preview.</strong> A clean, professional receipt or invoice updates instantly on the right as you type.</li>
+      <li><strong>Print or save as PDF.</strong> One click opens your browser's native print dialog — choose "Save as PDF" or print directly.</li>
+    </ol>
+    <p>Unlike most invoicing software, there is no account wall, no payment page, and no monthly subscription. The entire document is generated with client-side JavaScript running in your own browser, which is also why we never see or store your customer data.</p>
+    <p>New to invoicing? Read our full guide on <a href="/how-to-write-an-invoice.html">how to write an invoice</a>, including what to include and how it's different from a receipt.</p>
+  </section>
+
+  <section id="use-cases" class="content-section wrap">
+    <h2>Who Uses This Receipt Generator?</h2>
+    <div class="use-case-grid">
+      <div class="use-case">
+        <h3>Freelancers</h3>
+        <p>Designers, writers, and developers who need a fast, professional invoice without the overhead of accounting software.</p>
+      </div>
+      <div class="use-case">
+        <h3>Gig &amp; Delivery Workers</h3>
+        <p>Uber, Ola, DoorDash, and delivery drivers generating quick expense or fare receipts for reimbursement and tax records.</p>
+      </div>
+      <div class="use-case">
+        <h3>Small Business Owners</h3>
+        <p>Shop owners and service providers who want a printable receipt for a customer in under two minutes, with no POS system required.</p>
+      </div>
+      <div class="use-case">
+        <h3>Students &amp; Side Hustlers</h3>
+        <p>Anyone selling services or goods casually who needs a clean paper trail without signing up for paid tools.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Ad Slot: Footer (below FAQ, above site footer) -->
+  <section id="faq" class="content-section wrap">
+    <h2>Frequently Asked Questions</h2>
+    <details>
+      <summary>Is this invoice and receipt generator really free?</summary>
+      <p>Yes. It is 100% free with no hidden fees, no subscription, and no credit card required. There is no limit on how many invoices or receipts you can create.</p>
+    </details>
+    <details>
+      <summary>Do I need to create an account or log in?</summary>
+      <p>No. There is no sign up, login, or account creation. Open the page and start creating your invoice or receipt immediately.</p>
+    </details>
+    <details>
+      <summary>Is my business or client data stored anywhere?</summary>
+      <p>No data is sent to or stored on any server. Everything runs directly in your browser using JavaScript, and your draft is only kept locally on your own device so you don't lose your progress.</p>
+    </details>
+    <details>
+      <summary>How do I save my invoice as a PDF?</summary>
+      <p>Click the Print / Save as PDF button, then choose "Save as PDF" as the destination printer in your browser's print dialog. This works on Chrome, Edge, Firefox, and Safari on desktop and mobile. If you notice a date, title, or web address printed on the page, that's added by your browser — open "More settings" in the print dialog and turn off "Headers and footers" (or set Margins to "None") for a completely clean PDF.</p>
+    </details>
+    <details>
+      <summary>Can I use this for Uber, DoorDash, or delivery driver receipts?</summary>
+      <p>Yes. Gig workers commonly use this tool to quickly generate expense receipts, mileage receipts, and client invoices for tax and reimbursement purposes.</p>
+    </details>
+    <details>
+      <summary>Can I add my own business logo?</summary>
+      <p>Yes. Use the logo upload field to add your business logo. It appears instantly in the live preview and stays entirely in your browser.</p>
+    </details>
+  </section>
+
+  <!--
+    Ad Slot: Footer (below FAQ, above the site footer). Replace the span
+    below with:
+
+    <ins class="adsbygoogle"
+         style="display:block"
+         data-ad-client="ca-pub-XXXXXXXXXXXXXXXX"
+         data-ad-slot="XXXXXXXXXX"
+         data-ad-format="auto"
+         data-full-width-responsive="true"></ins>
+    <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+  -->
+  <div class="ad-slot ad-footer wrap" aria-hidden="true">
+    <span class="ad-label">Advertisement</span>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div class="footer-brand">
+      <a href="/" class="logo footer-logo" aria-label="Digital Receipt home">
+        <svg class="logo-mark" width="30" height="30" viewBox="0 0 34 34" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+          <rect width="34" height="34" rx="9" fill="url(#logoGradientFooter)"/>
+          <path d="M10 7h14v18.6l-2.2-1.45-2.2 1.45-2.2-1.45-2.2 1.45-2.2-1.45-2.2 1.45V7z" fill="#fff"/>
+          <rect x="13" y="12.5" width="8" height="1.6" rx="0.8" fill="#a9b8ef"/>
+          <rect x="13" y="16.3" width="8" height="1.6" rx="0.8" fill="#a9b8ef"/>
+          <rect x="13" y="20.1" width="5" height="1.6" rx="0.8" fill="#a9b8ef"/>
+          <defs>
+            <linearGradient id="logoGradientFooter" x1="0" y1="0" x2="34" y2="34" gradientUnits="userSpaceOnUse">
+              <stop stop-color="#2f5dff"/>
+              <stop offset="1" stop-color="#12b886"/>
+            </linearGradient>
+          </defs>
+        </svg>
+        <span class="logo-text">Digital <span class="logo-accent">Receipt</span></span>
+      </a>
+      <p>A free, no-signup invoice and receipt generator built for freelancers, gig workers, and small businesses. Everything runs in your browser — nothing is ever sent to a server.</p>
+    </div>
+
+    <div class="footer-col">
+      <h3>Product</h3>
+      <a href="#app">Create Invoice</a>
+      <a href="#how-it-works">How It Works</a>
+      <a href="#faq">FAQ</a>
+      <a href="/how-to-write-an-invoice.html">How to Write an Invoice</a>
+    </div>
+
+    <div class="footer-col">
+      <h3>Who It's For</h3>
+      <a href="#use-cases">Freelancers</a>
+      <a href="#use-cases">Gig &amp; Delivery Workers</a>
+      <a href="#use-cases">Small Businesses</a>
+    </div>
+
+    <div class="footer-col">
+      <h3>Privacy</h3>
+      <p>No sign up, no login, no accounts. Nothing you type is ever stored on a server or tracked.</p>
+      <a href="/privacy-policy.html">Privacy Policy</a>
+    </div>
+  </div>
+
+  <div class="wrap footer-bottom">
+    <p>&copy; <span id="footerYear">2026</span> Digital Receipt. All rights reserved. · <a href="/privacy-policy.html">Privacy Policy</a></p>
+  </div>
+</footer>
+
+<script src="js/site.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,32 @@
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor / IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Logs
+*.log
+npm-debug.log*
+
+# Dependencies (if tooling is added later)
+node_modules/
+
+# Environment / secrets
+.env
+.env.*
+
+# Netlify local folder
+.netlify/
+
+# Claude Code local settings
+.claude/settings.local.json
+
+# Temporary files
+*.tmp
+tmp/
